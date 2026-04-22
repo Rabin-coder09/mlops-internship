@@ -1,0 +1,20 @@
+{
+  "version": "v1",
+  "rows_processed": 9996,
+  "metric": "signal_rate",
+  "value": 0.4991,
+  "latency_ms": 51.126,
+  "seed": 42,
+  "status": "success",
+  "diagnostics": {
+    "close_mean": 46028.67738,
+    "close_std": 2410.691737,
+    "close_min": 41939.28,
+    "close_max": 50949.16,
+    "rolling_mean_min": 41967.85,
+    "rolling_mean_max": 50852.2,
+    "signal_transitions": 2778,
+    "max_signal_streak": 26,
+    "warmup_rows_excluded": 4
+  }
+}

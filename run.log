@@ -1,0 +1,17 @@
+2026-04-22T16:07:37+0530 | INFO     | mlops_pipeline | NumPy random seed set to 42 — run is reproducible
+2026-04-22T16:07:37+0530 | INFO     | mlops_pipeline | STEP 2/4 — Load & validate dataset
+2026-04-22T16:07:37+0530 | DEBUG    | mlops_pipeline | Loading dataset from: data.csv
+2026-04-22T16:07:37+0530 | INFO     | mlops_pipeline | Dataset loaded — rows=10000 (dropped 0 bad rows)
+2026-04-22T16:07:37+0530 | DEBUG    | mlops_pipeline | Columns: ['timestamp', 'open', 'high', 'low', 'close', 'volume_btc', 'volume_usd']
+2026-04-22T16:07:37+0530 | DEBUG    | mlops_pipeline | Close price range: min=41939.2800, max=50949.1600
+2026-04-22T16:07:37+0530 | INFO     | mlops_pipeline | STEP 3/4 — Compute rolling mean & generate signal
+2026-04-22T16:07:37+0530 | DEBUG    | mlops_pipeline | Computing rolling mean — window=5, min_periods=5
+2026-04-22T16:07:37+0530 | INFO     | mlops_pipeline | Rolling mean computed — 4 warm-up rows (NaN) excluded from signal
+2026-04-22T16:07:37+0530 | DEBUG    | mlops_pipeline | Generating signal — threshold offset=0.0
+2026-04-22T16:07:37+0530 | INFO     | mlops_pipeline | Signal generated — signal=1: 4989, signal=0: 5007, excluded NaN: 4
+2026-04-22T16:07:37+0530 | INFO     | mlops_pipeline | STEP 4/4 — Compute metrics & write output
+2026-04-22T16:07:37+0530 | INFO     | mlops_pipeline | Metrics summary — rows_processed=9996 | signal_rate=0.499100 | latency_ms=51.126
+2026-04-22T16:07:38+0530 | INFO     | mlops_pipeline | Metrics written to: metrics.json
+2026-04-22T16:07:38+0530 | INFO     | mlops_pipeline | ============================================================
+2026-04-22T16:07:38+0530 | INFO     | mlops_pipeline | MLOps Batch Job — END | status=success | latency_ms=51.126
+2026-04-22T16:07:38+0530 | INFO     | mlops_pipeline | ============================================================

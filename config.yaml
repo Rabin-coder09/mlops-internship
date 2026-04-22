@@ -1,0 +1,16 @@
+seed: 42
+window: 5
+version: "v1"
+
+# Advanced config (extra features beyond requirements)
+signal:
+  method: "rolling_mean"        # strategy used for signal generation
+  threshold: 0.0                # offset from rolling mean (0 = exact crossover)
+
+logging:
+  level: "DEBUG"                # DEBUG gives maximum observability
+  format: "structured"          # structured log lines
+
+output:
+  pretty_print: true            # pretty-print metrics.json
+  include_diagnostics: true     # include extra diagnostic fields in output
